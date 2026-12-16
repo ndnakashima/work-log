@@ -577,7 +577,7 @@ window.LOG_DATA = {
     { id: "ec3", projectId: "ecomm-ops", date: "2026-10-13", title: "Took the new ecommerce workflows live with strong early engagement",
       what: "Launched the new workflows in early October and tracked the first results against the year-to-date averages.",
       why: "Early numbers show whether the journey is working before it has time to scale a mistake.",
-      facts: "Early open rate about 72% and click rate about 32%, both above the year-to-date average.",
+      facts: "Early open rate about 72% and click rate about 32%, both bot-filtered and above the year-to-date average.",
       outcome: "Positive early results.",
       skills: "Lifecycle email, workflow automation, performance tracking",
       angle: "" },
