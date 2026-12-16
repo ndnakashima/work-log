@@ -41,6 +41,6 @@ Entries are real but de-identified. My employer is described as "a healthcare co
 }
 ```
 
-## License
+## Copyright
 
-The code is MIT licensed (see [LICENSE](LICENSE)). The work log content in `data.js` is © Naomi D. Nakashima.
+© 2026 Naomi D. Nakashima. All rights reserved. This repository is shared as a portfolio. The code, design and content may be viewed but not copied, modified or reused without permission. See [LICENSE](LICENSE).

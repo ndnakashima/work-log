@@ -53,6 +53,11 @@ button{cursor:pointer}
 .owner[hidden]{display:none}
 
 main{padding:40px clamp(18px,4vw,56px) 80px;max-width:980px;width:100%}
+.col{display:flex;flex-direction:column;min-width:0;min-height:100vh}
+.col main{flex:1}
+.site-foot{padding:18px clamp(18px,4vw,56px) 28px;max-width:980px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+.site-foot a{color:var(--muted)}
+.site-foot a:hover{color:var(--accent)}
 .notice{background:var(--chip);border-left:3px solid var(--rose);padding:10px 14px;margin-bottom:24px;font-size:14px;border-radius:0 8px 8px 0}
 .phead{border-bottom:2px solid var(--camel);padding-bottom:20px;margin-bottom:28px}
 .phead h2{margin:0;font-size:clamp(26px,3.4vw,36px);line-height:1.1}
@@ -140,7 +145,10 @@ dialog::backdrop{background:rgba(45,41,38,.55)}
     <div class="mobile-pick"><select id="mpick" aria-label="Choose a project"></select></div>
     <ul class="plist" id="plist"></ul>
   </aside>
-  <main id="main"></main>
+  <div class="col">
+    <main id="main"></main>
+    <footer class="site-foot">© 2026 Naomi D. Nakashima. All rights reserved. · <a href="https://helpmenaomi.com">helpmenaomi.com</a></footer>
+  </div>
 </div>
 
 <dialog id="entryDlg">
