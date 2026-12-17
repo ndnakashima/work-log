@@ -56,9 +56,9 @@ window.LOG_DATA = {
   entries: [
     /* ---------- Client A: Asana Workspace Setup ---------- */
     { id: "ca2", projectId: "client-a-asana", date: "2026-12-17", title: "Built the master project, team projects and routing automations",
-      what: "Created four shared fields in the organization's field library: Team, Status (To Do, In Progress, For Review, Approved / Ready to Ship, Shipped, On Hold), Reviewer and Point of Contact. Tested them in a private project, then built a master marketing project, a project for each team and my own personal tasks project. Every project has rules that move a task to the section matching its Status. The master project does the routing: setting the assignee adds the task to that person's project, and setting Team adds it to that team's project. A task can also go to a second team when the work crosses functions, such as Creative and Lifecycle, with the first team set as the primary owner.",
+      what: "Created four shared fields (Team, Status, Reviewer and Point of Contact), then built a master marketing project, a project for each team and my own personal tasks project. Every project has rules that move a task to the section matching its Status. The master project does the routing: setting the assignee adds the task to that person's project, and setting Team adds it to that team's project. A task can also go to a second team when the work crosses functions, such as Creative and Lifecycle, with the first team set as the primary owner.",
       why: "Recreate what nested portfolios did automatically, so each task shows up everywhere it belongs and stays in sync, without the team needing to learn a new way of working.",
-      facts: "Renamed Published to Shipped because not every deliverable gets published. Personal task projects for the rest of the team are on hold until I present the setup to the client's founder and CEO.",
+      facts: "Personal task projects for the rest of the team are on hold until I present the setup to the client's founder and CEO.",
       outcome: "The assignment rule is already running on live work. The full setup is ready to present.",
       skills: "Asana rules and automations, custom fields, workflow design",
       angle: "" },
