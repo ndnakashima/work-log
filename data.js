@@ -112,8 +112,8 @@ window.LOG_DATA = {
       angle: "" },
 
     /* ---------- Client B: Website Rebuild & Relaunch ---------- */
-    { id: "cb4", projectId: "client-b-site", date: "2026-12-28", title: "Built a rituals page and a waitlist kept separate from the newsletter",
-      what: "Defined what a \"ritual\" means for the brand and how the idea can grow with its services, then built the rituals page around five parts: three free now and two that open with the planned services, behind a waitlist. Added a waitlist form for the apothecary, the clinic or both, saved separately from newsletter signups, and updated the privacy policy to match. Simplified the newsletter signup and removed a weekly sending promise from the copy.",
+    { id: "cb4", projectId: "client-b-site", date: "2026-12-28", title: "Built an initial offers page and a waitlist kept separate from the newsletter",
+      what: "Defined the brand's core offer and how it can grow with its services, then built an initial offers page around five parts: three free now and two that open with the planned services, behind a waitlist. Added a waitlist form for the apothecary, the clinic or both, saved separately from newsletter signups, and updated the privacy policy to match. Simplified the newsletter signup and removed a weekly sending promise from the copy.",
       why: "Interest in a future service is a different signal from wanting a newsletter, so the two lists shouldn't mix.",
       facts: "",
       outcome: "The waitlist is live. Next: choose an email platform (beehiiv and GoHighLevel are the two being considered) and confirm the live waitlist saves correctly.",
@@ -134,7 +134,7 @@ window.LOG_DATA = {
       skills: "Google Analytics, consent management, privacy by design, DNS, Railway",
       angle: "Track which form someone used, never what they typed." },
     { id: "cb1", projectId: "client-b-site", date: "2026-12-27", title: "Replaced a previous developer's site with one the client fully controls",
-      what: "Reviewed the old site, a backup of its code and the new brand guidelines. Set up a new GitHub repository connected to Railway, with a test version and its own database. Rebuilt the homepage section by section to match the layout the client liked, in the new branding, with a ritual quiz and email signup. Moved over the clinic, journal and policy pages with one shared header and footer, and added a cookie banner with matching policy wording.",
+      what: "Reviewed the old site, a backup of its code and the new brand guidelines. Set up a new GitHub repository connected to Railway, with a test version and its own database. Rebuilt the homepage section by section to match the layout the client liked, in the new branding, with an onboarding quiz and email signup. Moved over the clinic, journal and policy pages with one shared header and footer, and added a cookie banner with matching policy wording.",
       why: "The client didn't control the previous developer's site. Keeping the layout she already liked meant the rebuild changed ownership and branding without starting the design over.",
       facts: "Before building, we agreed that patient information lives only in Healthie, and that the marketing system holds no health information.",
       outcome: "A working rebuild on the client's own repository and hosting by the end of the evening.",
